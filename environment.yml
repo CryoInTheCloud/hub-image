@@ -91,6 +91,7 @@ dependencies:
   - leafmap>=0.36
   - lonboard>=0.9
   - matplotlib>=3.10.0
+  - panel>=1.11.2
   - plotly~=5.18
   - seaborn>=0.13 # statistical plotting with matplotlib
 
