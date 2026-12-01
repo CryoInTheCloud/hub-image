@@ -54,7 +54,7 @@ dependencies:
   - jupyterlab-myst>=2.4
   - jupyterlab_pygments>=0.3 # To bring extension up-to-date
   - jupytergis>=0.16.6
-  - jupytext>=1.17
+  - jupytext>=1.19.7
   - nbdime>=4.0
 
   # JupyterBook Addons
