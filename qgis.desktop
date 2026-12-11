@@ -1,4 +1,4 @@
-# From: https://github.com/qgis/QGIS/blob/ltr-3_28/linux/org.qgis.qgis.desktop.in
+# From: https://github.com/qgis/QGIS/blob/ltr-4_4/linux/org.qgis.qgis.desktop.in
 [Desktop Entry]
 Type=Application
 Name=QGIS Desktop
@@ -11,4 +11,4 @@ StartupNotify=false
 Categories=Qt;Education;Science;Geography;
 MimeType=application/x-qgis-project;application/x-qgis-project-container;application/x-qgis-layer-settings;application/x-qgis-layer-definition;application/x-qgis-composer-template;image/tiff;image/jpeg;image/jp2;application/x-raster-aig;application/x-raster-ecw;application/x-raster-mrsid;application/x-mapinfo-mif;application/x-esri-shape;application/vnd.google-earth.kml+xml;application/vnd.google-earth.kmz;application/geopackage+sqlite3;
 Keywords=map;globe;postgis;wms;wfs;ogc;osgeo;
-StartupWMClass=QGIS3
+StartupWMClass=QGIS4
