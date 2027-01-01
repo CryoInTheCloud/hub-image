@@ -84,7 +84,7 @@ dependencies:
   - bokeh>=3.8
   - cartopy>=0.24.0 # geospatial plotting with matplotlib
   - geemap>=0.32
-  - geoviews>=1.15
+  - geoviews>=1.16.0
   - hvplot>=0.10
   - ipyleaflet>=0.19
   - ipympl>=0.9 # This enables matplotlib interaction with jupyter widgets
